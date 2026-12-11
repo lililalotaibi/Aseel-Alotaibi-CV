@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title> Aseel Alotaibi | CV</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  
+  <header class="navbar">
+    <img src="logo.jpeg" alt="Aseel Alotaibi" class="profile-img"
+           onerror="this.style.display='none'">
+
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#education">EDUCATION</a></li>
+        <li><a href="#skills">SKILLS</a></li>
+        <li><a href="#projects">PROJECTS</a></li>
+        <li><a href="#experience">CERTIFICATES& VOLUNTEERING</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <button id="themeToggle" class="icon-btn" title="Toggle dark mode"></button>
+      <button id="menuToggle" class="icon-btn menu-btn" title="Menu"></button>
+    </div>
+  </header>
+
+  <main>
+
+    
+    <section id="home" class="hero">
+
+      <h1>Hi, I'm <span class="highlight">Aseel Alotaibi</span></h1>
+      <p class="typing">I'm a <span id="typed"></span><span class="cursor">|</span></p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn">CONTACT ME </a>
+        <a href="#projects" class="btn btn-outline">MY WORK</a>
+      </div>
+    </section>
+
+    
+    <section id="about" class="section reveal">
+      <h2 class="section-title">ABOUT ME</h2>
+      <p>
+       Computer Science student currently in my third year, with a strong interest
+       in Artificial Intelligence. Passionate about learning new technologies and
+       continuously developing my skills in computing and technologies.
+      </p>
+    </section>
+
+    
+    <section id="education" class="section reveal">
+      <h2 class="section-title">EDUCATION</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="date">2024 – 3RD YEAR </span>
+          <h3>Bachelor of Computer Science</h3>
+          <p>Shaqra University</p>
+        </div>  
+    </section>
+
+    
+    <section id="skills" class="section reveal">
+      <h2 class="section-title"> TECHNICAL SKILLS</h2>
+      
+      <div class="skills-grid">
+        <div class="skill">
+          <div class="skill-info"><span>JAVA</span><span>70%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="70"></div></div>
+        </div>
+
+        <div class="skill">
+          <div class="skill-info"><span>PYTHON</span><span>75%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="75"></div></div>
+        </div>  
+      </div>
+
+      <h2 class="section-title"> CURRENTLY LEARNING</h2>
+      <div class="skills-grid">
+        <div class="skill">
+          <div class="skill-info"><span>HTML</span><span>70%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="70"></div></div>
+
+        </div>
+        <div class="skill">
+          <div class="skill-info"><span>POWER BI</span><span>60%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="60"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-info"><span>JAVASCRIPT</span><span>60%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="55"></div></div>
+        </div>
+        </div>
+
+      <h3 class="sub-title">SOFT SKILLS</h3>
+      <div class="tags">
+        <span>PUNCTUALITY & TIME MANAGEMENT</span>
+        <span>TEAMWORK & COLLABORATION</span>
+        <span>ORGANIZATION & ATTENTION TO DETAILS</span>
+        <span>PUBLIC SPEAKING & PRESENTATION SKILLS</span>
+      </div>
+    </section>
+
+   
+    <section id="projects" class="section reveal">
+      <h2 class="section-title">PROJECTS</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>AI-Maze-Solver-Visualizer</h3>
+          <p>Al project that solves mazes using
+          BFS, DFS, A* and Greedy algorithms with GUl visualization using Python</p>
+          <div class="tags small"><span>PYTHON</span><span>Team project</span></div>
+          <a href="https://github.com/lililalotaibi" target="_blank" class="card-link">View on GitHub →</a>
+        </div>
+        <div class="card">
+          <h3>Spell-Checker</h3>
+          <p>Smart Spell Checker built with
+          Python using Trie data structure for fast word searching and spellchecker library for suggestions.
+          Features a Tkinter GUI with threading support.</p>
+          <div class="tags small"><span>PYTHON</span><span>Team Project</span></div>
+          <a href="https://github.com/lililalotaibi" target="_blank" class="card-link">View on GitHub →</a>
+        </div>
+        <div class="card">
+          <h3>BASIR</h3>
+          <p>An accessible bilingual visual question-answering assistant</p>
+          <div class="tags small"><span>PYTHON</span><span>Team Project</span></div>
+          
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="experience" class="section reveal">
+      <h2 class="section-title">CERTIFICATES & VOLUNTEERING</h2>
+
+      
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="volunteer">Volunteering</button>
+        <button class="tab-btn" data-tab="certs">Certificates</button>
+      </div>
+
+      <div class="tab-content active" id="volunteer">
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="date">2026</span>
+            <h3>Content & Community Impact Member</h3>
+            <p>Data Innovation & AI Hub– Crafting hub content and driving community impact.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="certs">
+        <ul class="cert-list">
+          <li><strong>Foundations in Generative AI</strong> – IBM Skills build, 2026</li>
+          <li><strong>Artificial Intelligence Fundamentals with Capstone Project</strong> –  IBM Skills build, 2025</li>
+        </ul>
+      </div>
+    </section>
+
+   
+    <section id="contact" class="section reveal">
+      <h2 class="section-title">Contact Me</h2>
+
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          
+          <a href="mailto:aseelabdullah06@outlook.com">OUTLOOK</a>
+          <a href="https://www.linkedin.com/in/aseel-alotaibi-114624446?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank">LINKEDIN</a>
+          <a href="https://github.com/lililalotaibi" target="_blank">GITHUB</a>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+  <h3>RATE MY CV ⭐</h3>
+  <input type="text" id="name" placeholder="Your Name">
+
+  <div class="stars" id="stars">
+    <span data-value="1">★</span>
+    <span data-value="2">★</span>
+    <span data-value="3">★</span>
+    <span data-value="4">★</span>
+    <span data-value="5">★</span>
+  </div>
+
+  <textarea id="message" rows="3" placeholder="Leave a comment..."></textarea>
+  <button type="submit" class="btn">Submit Rating</button>
+  <p id="formMsg" class="form-msg"></p>
+
+  <div id="reviews"></div>
+</form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Aseel Alotaibi. All rights reserved.</p>
+  </footer>
+
+  
+  <button id="toTop" class="to-top" title="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
